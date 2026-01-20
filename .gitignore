@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Build outputs
+dist
+dist-ssr
+
+# Database backups
+*.sql
+temp_db_backups/
+backend/temp_db_backups/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
