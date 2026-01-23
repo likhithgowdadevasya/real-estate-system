@@ -3,7 +3,8 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:5000/api/auth';
+const API_BASE_URL = import.meta.env.VITE_API_URL + '/api/auth';
+
 
 const LoginPage = ({ onLogin }) => {
     const [formData, setFormData] = useState({ Email: '', Password: '' });
