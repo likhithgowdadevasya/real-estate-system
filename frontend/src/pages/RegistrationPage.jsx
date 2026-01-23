@@ -36,6 +36,7 @@ const RegistrationPage = () => {
                 navigate('/'); 
             }, 1000); 
             
+            
         } catch (err) {
             setError(err.response?.data?.error || 'Registration failed. Check server status or if email is duplicated.');
         }
